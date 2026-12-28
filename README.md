@@ -9,18 +9,17 @@ MUSE-AGILE is a framework for multi-dataset drug-target affinity (DTA) predictio
 ## Features
 
 - Unified multi-dataset training (Davis, KIBA, BindingDB, etc.) with consistent pKd labeling
-- Self-evolving / agent-guided encoder learning
-- Zero-shot evaluation on held-out datasets
-- Multi-target drug repurposing with optional anti-target soft penalty
-- Support for both **WGL** (with molecular global feature and other graph readout, and **WOGL** (without molecular global feature and only pharmacophore-aware graph readout) variants
-
+- Self-evolving / agent-guided biomolecule encoder which helps in generalization. 
+- Zero-shot evaluation on held-out datasets competitive performance with SOTA models
+- Multi-target drug repurposing with optional anti-target soft penalty for personalized repurposing, tested on recently developed **Daraxonrasib** ranked 45 among 7700 molecules.
+- Tested on OOD data such as Chinese traditional medicine (TCM), and Food compounds from Foodb.
 ---
 
 ## Installation
 
 ```bash
 # Clone the repository
-download the code and unzip the source code
+Unzip the source code
 # Create and activate environment (recommended)
 conda create -n muse-agile python=3.10
 conda activate muse-agile
