@@ -19,8 +19,8 @@ MUSE-AGILE is a framework for multi-dataset drug-target affinity (DTA) predictio
 
 ```bash
 # Clone the repository
-download the data from release: https://github.com/khushnood/muse-agile-dta/releases/tag/%23muse-aglie-data
-Unzip the source code
+## Download the data from release: https://github.com/khushnood/muse-agile-dta/releases/tag/%23muse-aglie-data
+## Unzip the source code
 # Create and activate environment (recommended)
 conda create -n muse-agile python=3.10
 conda activate muse-agile
